@@ -1,0 +1,523 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: 0;
+}
+
+:root {
+
+  --cor-primaria: #5EC2B7;
+  --cor-secundaria: #83C5BE;
+
+
+  --cinza: #5E6973;
+  --verde-nefrp: #006D77;
+  --verde-escuro: #036666;
+  --verdeclaro: #02C39A;
+  --branco: #EFF7F6;
+  --fonte-titulo: "Geologica", sans-serif;
+  --fonte-texto: "inter", sans-serif;
+}
+h2{
+  width: auto;
+  height: auto;
+}
+
+.logo {
+  min-height: 100px;
+  min-width: 75px;
+}
+
+body {
+  font-family: var(--fonte-texto);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0;
+
+}
+#frese2{
+  color: #006D77;
+}
+.topo {
+  min-height: 75px;
+  padding: 20px 10px;
+  background-color:var(--cor-primaria);
+}
+
+.grid-topo {
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr;
+}
+
+/* ===== MENU DE NAVEGAÇÃO ===== */
+#menu-topo {
+  background-color: var(--cor-primaria);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 30px 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  color: var(--branco);
+}
+
+/* Logo */
+#menu-topo img {
+  height: 100px;
+}
+
+/* Links */
+#menu-topo a {
+  color: var(--roxo-escuro);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin: 0 20px;
+  transition: 0.3s;
+}
+
+/* Hover */
+#menu-topo a:hover {
+  color: var(--laranja);
+}
+
+/* Link ativo (HOME) */
+#menu-topo .atual {
+  color: var(--cinza);
+  border-bottom: 2px solid var(--cinza);
+}
+
+.texto-cinza {
+  color: var(--cinza)
+}
+
+.frase {
+  height: 300px;
+}
+
+#menu-topo {
+  grid-column: 2/4;
+}
+
+.grid-topo>h2 {
+  grid-column: 1/3;
+  align-self: center;
+  font-family: var(--fonte-titulo);
+  font-size: 6.2rem;
+  font-weight: 900;
+  text-align: center;
+  color: var(--branco);
+  line-height: 90%;
+  text-shadow: 4px 8px 10px #000000;
+
+}
+
+.grid-topo>h2 span {
+  color: var(--cinza);
+
+}
+
+#menu-topo>ul {
+  display: flex;
+  list-style: none;
+  justify-content: space-around;
+  align-items: center;
+  height: 100%;
+
+}
+
+#meu-topo a {
+  font-size: 1.5rem;
+  font-family: var(--fonte-titulo);
+  color: var(--branco);
+  text-decoration: none;
+  border-bottom: 1px solid var(--branco);
+}
+
+#menu-topo a:hover {
+  color: var(--cinza);
+  text-decoration: underline;
+}
+
+.atual {
+  color: var(--cinza);
+  border-bottom: 1px solid var(--branco);
+}
+
+#info {
+  min-height: 370px;
+  background-color: var(--laranja);
+  padding: 20px 10px;
+}
+
+.letras {
+  height: 100px;
+  width: 75px;
+  color: var(--branco);
+}
+
+#info h3 {
+  font-family: var(--fonte-titulo);
+  font-size: 2.5rem;
+  font-weight: 900;
+  background-color: var(--roxo-escuro);
+  color: var(--branco);
+  text-align: center;
+  width: fit-content;
+  margin: 0 auto;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+#info .icones {
+  display: grid;
+  margin: 20px;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.icones article {
+  max-width: 260px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.icones h4 {
+  text-align: center;
+  font-size: 1.5rem;
+  color: var(--cinza);
+  font-weight: 900;
+  margin-top: 20px;
+}
+
+
+/* Seção principal */
+.pilates-section {
+  text-align: center;
+  color: var(--cinza);
+}
+
+/* Topo */
+.top-section {
+  background-color: var(--cinza);
+  color: white;
+  padding: 30px 10px;
+}
+
+.top-section h2 {
+  background-color: var(--turquesa);
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+.dona{
+  justify-content: flex-end;
+  display: flex;
+}
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.feature img {
+  width: 200px;
+  height: 200px;
+  margin-bottom: 10px;
+}
+.img{
+  height: auto;
+  width: 100px;
+}
+
+/* Parte inferior */
+.bottom-section {
+  background: linear-gradient(to bottom, var(--cor-primaria), var(--claro));
+  padding: 40px 20px;
+}
+
+.bottom-section h3 {
+  width: 800px;
+  margin: 0 auto 30px;
+  font-size: 1.4rem;
+  color: var(--cinza);
+}
+
+.bottom-section strong {
+  color: var(--verde-agua);
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  max-width: 250px;
+}
+
+.card img {
+  width: 600px;
+  height: 150px;
+  object-fit: cover;
+}
+
+.card p {
+  padding: 15px;
+  font-weight: 500;
+  color: var(--cinza);
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: var(--claro);
+  color: var(--cinza);
+}
+
+/* Seção principal */
+.vida-ativa {
+  background: linear-gradient(to bottom, var(--turquesa), var(--claro));
+  text-align: center;
+  padding-bottom: 50px;
+}
+
+/* Introdução */
+.intro {
+  padding: 60px 20px;
+  position: relative;
+}
+
+.intro h2 {
+  color: white;
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.intro p {
+  max-width: 700px;
+  margin: 0 auto 30px;
+  color: white;
+  line-height: 1.6;
+}
+
+.btn {
+  background-color: var(--claro);
+  color: var(--cinza);
+  border: none;
+  padding: 12px 25px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: var(--verde-agua);
+  color: white;
+}
+
+.instrutora {
+  margin-top: 30px;
+  width: 180px;
+}
+
+/* Nossa Loja */
+.loja {
+  background-color: var(--turquesa);
+  padding: 60px 20px;
+  color: white;
+  text-align: left;
+}
+
+.loja h3 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 40px;
+}
+
+.loja-conteudo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.loja .texto {
+  max-width: 450px;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.foto-loja {
+  width: 350px;
+  border-radius: 15px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Redes sociais */
+.social {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.social img {
+  width: 35px;
+  transition: 0.3s;
+}
+
+.social img:hover {
+  transform: scale(1.2);
+}
+
+/* Imagem final */
+.imagem-final img {
+  width: 100%;
+  max-width: 600px;
+  margin-top: 40px;
+}
+
+/* --- Ajustes gerais --- */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color:var(--verde-nefrp);
+  color: white;
+  margin: 0;
+  padding: 0;
+
+}
+
+.vida-ativa {
+  background: linear-gradient(to bottom, #006D77,#06CCCC);
+  text-align: center;
+  padding: 40px 15px;
+
+}
+
+
+.intro {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.intro h2 {
+  color: white;
+  font-size: 1.8rem;
+  
+  margin-bottom: 10px;
+}
+
+.intro p {
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+
+.btn {
+  background-color: var(--cor-primaria);
+  color: #5E6973;
+  border: none;
+  padding: 16px 18px;
+  font-weight: bold;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.btn:hover {
+  background-color: #02C39A;
+  color: white;
+}
+.img{
+  width: 100px;
+  height: 110px;
+}
+
+.instrutora {
+  margin-top: 20px;
+  width: 140px;
+  
+}
+
+
+.loja {
+  background-color:#02C39A;
+  padding: 40px 15px;
+ 
+}
+
+.loja h3 {
+  text-align: center;
+  font-size: 1.5rem;
+
+  margin-bottom: 25px;
+}
+
+.loja-conteudo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.loja .texto {
+  max-width: 400px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.foto-loja {
+  width: 280px;
+  
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+
+.social {
+  margin-top: 30px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+ 
+
+}
+
+.social img {
+  width: 28px;
+  transition: 0.3s;
+}
+
+.social img:hover {
+  transform: scale(1.15);
+}
+
+
+.imagem-final img {
+  width: 80%;
+  max-width: 450px;
+  margin-top: 30px;
+}
+
+.frase {
+  text-align: center;
+}
