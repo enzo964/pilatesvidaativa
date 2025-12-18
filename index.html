@@ -106,3 +106,37 @@
           <img src="imagens/image 7 (1).png" alt="Pessoa praticando pilates">
         </div>
       </section>
+      <main id="formmain">
+        <div id="form">
+        <h1 class="nosso">Formulario</h1>
+        <h2 class="nosso">Fale Conosco</h2>
+        <form action="pilates.php" method="post">
+            <label for="nome">Nome:</label>
+            <br>
+            <input type="text" name="nome" id="nome" required>
+            <br>
+            <label for="mail">E-mail:</label><br>
+            <input type="email" name="mail" id="mail"> 
+            <br>
+            <label for="telefone">Telefone:</label><br>
+            <input type="tel" name="telefone" id="telefone">
+            <br>
+            <label for="comentario">Motivo: </label><br><br>
+            <textarea name="comentario" id="comentario" rows="8" cols="20"></textarea>
+            <br>
+            <label for="cid">Cidade: </label><br>
+            <select name="cid" id="cid">
+            <option value="Brumado-BA"selected>Brumado-Ba</option>
+            <option value="Conquista">Conquista</option>
+            <option value="Dombasilio">Dombasilio</option>
+            <option value="Livramento">Livramento</option>
+        </select>
+        <br>
+        <button>Enviar</button>
+        </form>
+        </div>
+    </main>
+</div>
+
+</body>
+</html>
